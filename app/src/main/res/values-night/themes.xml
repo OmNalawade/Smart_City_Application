@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.CityConnect" parent="Base.Theme.CityConnect" />
+
+    <style name="Base.Theme.CityConnect" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/teal_dark</item>
+        <item name="colorPrimaryVariant">@color/teal_medium</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="android:windowBackground">@color/white</item>
+
+        <item name="android:statusBarColor">#6f6f6f</item>
+        <item name="android:navigationBarColor">#dadada</item>
+
+
+
+    </style>
+
+</resources>

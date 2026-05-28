@@ -1,0 +1,23 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.CityConnect" parent="Base.Theme.CityConnect" />
+
+    <style name="Base.Theme.CityConnect" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/teal_dark</item>
+        <item name="colorPrimaryVariant">@color/teal_medium</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- ✅ FIXED -->
+        <item name="android:statusBarColor">@color/teal_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <item name="android:navigationBarColor">@color/white</item>
+
+    </style>
+
+    <style name="RoundedCorners" parent="">
+        <item name="cornerSize">16dp</item>
+    </style>
+
+</resources>

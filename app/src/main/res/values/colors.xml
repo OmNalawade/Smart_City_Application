@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary_blue">#3B82F6</color>
+    <color name="light_blue">#06B6D4</color>
+    <color name="background_gray">#F6F8FC</color>
+    <color name="text_gray">#666666</color>
+    <color name="text_dark">#222222</color>
+    <color name="text_medium">#777777</color>
+    <color name="teal_dark">#1A5F5F</color>
+    <color name="teal_medium">#2A7F7F</color>
+    <color name="teal_light">#3A9F9F</color>
+
+    <color name="actionbar_bg">#1A5F5F</color>
+    <color name="actionbar_text">#FFFFFF</color>
+</resources>

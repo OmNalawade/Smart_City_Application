@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Service Worker Illustration Placeholder -->
+    <path
+        android:fillColor="#87CEEB"
+        android:pathData="M30,80 L30,100 L50,100 L50,80 Z"/>
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M25,75 L55,75 L55,80 L25,80 Z"/>
+    <path
+        android:fillColor="#87CEEB"
+        android:pathData="M70,80 L70,100 L90,100 L90,80 Z"/>
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M65,75 L95,75 L95,80 L65,80 Z"/>
+    <!-- Tools -->
+    <path
+        android:fillColor="#8B4513"
+        android:pathData="M35,85 L45,85 L45,95 L35,95 Z"/>
+    <path
+        android:fillColor="#C0C0C0"
+        android:pathData="M75,85 L85,85 L85,95 L75,95 Z"/>
+</vector>
